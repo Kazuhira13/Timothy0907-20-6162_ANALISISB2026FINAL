@@ -1,0 +1,6 @@
+@NetGuardAPI_HostAddress = http://localhost:5250
+
+GET {{NetGuardAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
