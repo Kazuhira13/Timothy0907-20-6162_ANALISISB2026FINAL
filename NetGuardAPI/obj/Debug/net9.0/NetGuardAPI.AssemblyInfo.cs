@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NetGuardAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36fde0b0e9c805ce12aac8e51d1aec0daef5638c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+50dfe5ef38c1cbbb5c5cb3f0d6df08a496464a24")]
 [assembly: System.Reflection.AssemblyProductAttribute("NetGuardAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NetGuardAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
